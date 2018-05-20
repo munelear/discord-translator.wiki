@@ -24,7 +24,3 @@ For Example:
 ## Get help inside Discord
 
 Use `!translate help` or mention `@Translator`
-
-## Requesting features or reporting bugs
-
-Please join the [official Discord server](https://discord.gg/uekTNPj) to report problems or discuss new features/improvements with the community.

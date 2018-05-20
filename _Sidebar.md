@@ -10,4 +10,3 @@
 * [Statistics](https://github.com/munelear/discord-translator/wiki/Get-Statistics)
 ## Developers
 * [Running Bot](https://github.com/munelear/discord-translator/wiki/Running-Bot)
-* [Contributing](https://github.com/munelear/discord-translator/wiki/Contribute)
