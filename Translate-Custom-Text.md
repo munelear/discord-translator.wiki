@@ -1,8 +1,3 @@
-> ### ⚠ Warning
-> This is a legacy wiki entry for version `0.4.2` of the bot.
->
-> **To view the most recent documentations, please visit the [official website](http://nvu.io/bots/discord-translator/#wiki/custom).**
-
 ***
 <br><br><br><br>
 

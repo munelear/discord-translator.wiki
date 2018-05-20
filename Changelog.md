@@ -1,4 +1,10 @@
-[View commit history on GitHub](https://github.com/aziznatour/discord-translator/commits/master)
+[View commit history on GitHub](https://github.com/munelear/discord-translator/commits/master)
+
+### `v.0.5.0` - 20 May 2018
+
+* **Changes**:
+   
+   * Forked last available public version for personal use
 
 ### `v.0.4.1 Beta` - 19 Jan 2018
 

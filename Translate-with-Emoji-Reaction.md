@@ -1,14 +1,9 @@
-> ### ⚠ Warning
-> This is a legacy wiki entry for version `0.4.2` of the bot.
->
-> **To view the most recent documentations, please visit the [official website](http://nvu.io/bots/discord-translator/#wiki/react).**
-
 ***
 <br><br><br><br>
 
 You can translate a message by simply reacting to it with a flag emoji - the bot will detect the country and translate to all official languages of that country.
 
-**[View full list of supported languages](https://github.com/aziznatour/discord-translator/wiki/Supported-Languages)**
+**[View full list of supported languages](https://github.com/munelear/discord-translator/wiki/Supported-Languages)**
 
 ## Reacting
 
