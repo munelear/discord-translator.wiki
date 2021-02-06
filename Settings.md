@@ -5,6 +5,3 @@ The `settings` main command only works for server **admins** and has to be calle
 
 ## Change server's default language
 > !translate settings setLang to `[lang]`
-
-## Disconnect bot
-> !translate settings disconnect
