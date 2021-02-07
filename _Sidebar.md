@@ -7,5 +7,3 @@
 * [Translate Channel](https://github.com/munelear/discord-translator/wiki/Translate-Channel-Automatic)
 * [Settings](https://github.com/munelear/discord-translator/wiki/Settings)
 * [Statistics](https://github.com/munelear/discord-translator/wiki/Get-Statistics)
-## Developers
-* [Running Bot](https://github.com/munelear/discord-translator/wiki/Running-Bot)
