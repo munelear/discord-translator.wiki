@@ -19,3 +19,4 @@ To stop the automatic translation, remove the individual channels from the group
 * Messages by bots are ignored.
 * Command messages are also ignored.
 * If you have a lot of users speaking different languages, then it is advised you create a channel per language, link them together, and set the language for each channel.
+***
