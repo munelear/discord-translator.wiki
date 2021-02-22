@@ -1,6 +1,4 @@
 ***
-<br><br><br><br>
-
 You can translate a message by simply reacting to it with a flag emoji - the bot will detect the country and translate to all official languages of that country.
 
 **[View full list of supported languages](https://github.com/munelear/discord-translator/wiki/Supported-Languages)**
@@ -12,10 +10,8 @@ You can translate a message by simply reacting to it with a flag emoji - the bot
 3. Scroll down to select a country from the emoji flags list
 
 ## Notes
-* Help command: `!translate help react`
 * Some official languages are not supported (limitation by Google).
 * A couple of flags represent **uninhabited lands** and therefore, no languages to translate to.
 * Messages by **bots** are ignored - reacting to them will not have an effect.
 * **Will not work with messages that were written before the bot joined your server.**
 ***
-Feature added in `v.0.3.8`
