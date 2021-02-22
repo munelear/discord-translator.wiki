@@ -4,7 +4,7 @@ You can link channels together with the `!t link` command and set their language
 ## Command
 > !t link <#channel1> <#channel2> ... <#channelN>
 >
-> !t set <language>
+> !t set \<language\>
 
 ## Stopping
 
