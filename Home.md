@@ -1,5 +1,4 @@
 ***
-
 The bot's default prefix is `!t` - All commands must start with this prefix for the bot to process them.
 
 ## Important Notes
@@ -19,3 +18,4 @@ For Example:
 ## Get help inside Discord
 
 Use `!t help` or mention `@Translator`
+***
